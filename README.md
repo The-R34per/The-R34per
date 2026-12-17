@@ -11,7 +11,7 @@
 <p align="center">
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-    <img alt="About, as a git log: building a windows 11 exploit framework that goes undetected from windows defender; learning Swift and how to build iOS applications; started back doing all of this in 2023" src="profile/cards/about-light.svg" width="100%">
+    <img alt="About, as a git log: Developing a Windows 11 security & exploit research framework (today); Building iOS applications with Swift (this week); Started software & security journey (2023)" src="profile/cards/about-light.svg" width="100%">
   </picture>
 </p>
 
