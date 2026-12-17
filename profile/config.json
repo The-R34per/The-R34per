@@ -1,0 +1,89 @@
+{
+  "username": "The-R34per",
+  "name": "C Shea",
+  "role": "Ethical Hacker who enjoys scripting, coding and creating custom tools for offensive cybersecurity",
+  "location": "Troy NY, USA",
+  "photo": {
+    "file": "profile/photo.png",
+    "rotate": 0,
+    "crop": { "left": 0.07, "top": 0, "width": 0.666, "height": 1 },
+    "mask": { "rx": 0.46, "ry": 0.48 }
+  },
+  "about": [
+    { "message": "building a windows 11 exploit framework that goes undetected from windows defender", "when": "today" },
+    { "message": "learning Swift and how to build iOS applications", "when": "this week" },
+    { "message": "started back doing all of this in 2023", "when": "2023" }
+  ],
+  "currently": {
+    "Currently Building": ["SpectralStrike", "Windows 11 exploit framework"],
+    "Researching": ["Windows internals", "Endpoint security", "Application security"],
+    "Currently Learning": ["Swift", "iOS development", "Low-level systems programming"],
+    "Future Goals": ["Systems programming", "Software security"]
+  },
+  "stack": {
+    "Programming Languages": [
+      { "name": "Python", "icon": "python" },
+      { "name": "JavaScript", "icon": "javascript" },
+      { "name": "Java", "icon": "openjdk" },
+      { "name": "C", "icon": "c" },
+      { "name": "C++", "icon": "cplusplus" },
+      { "name": "Swift", "icon": "swift" },
+      { "name": "Bash", "icon": "gnubash" }
+    ],
+    "Frameworks & Development": [
+      { "name": "React", "icon": "react" },
+      { "name": "Node.js", "icon": "nodedotjs" },
+      { "name": "HTML/CSS", "icon": "html5" },
+      { "name": "SQL", "icon": null, "line": "sql" },
+      { "name": "Microsoft 365", "icon": null, "line": "grid" }
+    ],
+    "Tools & Technologies": [
+      { "name": "Git", "icon": "git" },
+      { "name": "Docker", "icon": "docker" },
+      { "name": "Linux", "icon": "linux" },
+      { "name": "PowerShell", "icon": null, "line": "terminal" },
+      { "name": "VS Code", "icon": null, "line": "code" }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Java-Chat-Server",
+      "url": "https://github.com/The-R34per/Java-Chat-Server",
+      "description": "A network-based, multi-client chat application featuring AES-encrypted messaging, password-based key derivation, and a client-server architecture.",
+      "language": "Java",
+      "tags": ["Java", "Networking", "Cryptography"]
+    },
+    {
+      "name": "GhostManifest",
+      "url": "https://github.com/The-R34per/GhostManifest",
+      "description": "A Python-based system collection tool that gathers designated files, packages them into ZIP archives, and transfers them to a remote server for controlled analysis.",
+      "language": "Python",
+      "tags": ["Python", "System Administration", "Cybersecurity"]
+    },
+    {
+      "name": "Discord-Remote-Access-Trojan",
+      "url": "https://github.com/The-R34per/Discord-Remote-Access-Trojan",
+      "description": "An educational remote administration project demonstrating Discord-based communication with a host system and remote command execution in controlled environments.",
+      "language": "Python",
+      "tags": ["Python", "Discord API", "Remote Administration"]
+    },
+    {
+      "name": "SpectralStrike",
+      "url": "https://github.com/The-R34per/SpectralStrike",
+      "description": "A beginner-focused cybersecurity operations dashboard designed to make reconnaissance, OSINT, vulnerability intelligence, and infrastructure mapping more accessible.",
+      "language": "Python / JavaScript",
+      "tags": ["Cybersecurity", "OSINT", "Ethical Hacking"]
+    }
+  ],
+  "links": [
+    { "label": "Website", "url": "https://collinshea.dev/", "icon": null, "line": "globe" },
+    { "label": "Instagram", "url": "https://www.instagram.com/cshea1024", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/The-R34per", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/collinshea/", "icon": null, "line": "linkedin" },
+    { "label": "Email", "url": "mailto:collin.shea1015@gmail.com", "icon": "gmail" }
+  ],
+  "extraLinks": {
+    "website": "https://collinshea.dev/",
+    "linktree": "https://linktr.ee/CollinShea"
+  }
+}
