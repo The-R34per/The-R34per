@@ -10,9 +10,13 @@
     "mask": { "rx": 0.46, "ry": 0.48 }
   },
   "about": [
-    { "message": "building a windows 11 exploit framework that goes undetected from windows defender", "when": "today" },
-    { "message": "learning Swift and how to build iOS applications", "when": "this week" },
-    { "message": "started back doing all of this in 2023", "when": "2023" }
+    { "message": "developing a Windows 11 exploit framework for offensive security research", "when": "today" },
+    { "message": "learning Swift and iOS application development", "when": "this week" },
+    { "message": "researching Windows internals, endpoint security and application security", "when": "" },
+    { "message": "built SpectralStrike, a beginner-focused OSINT and reconnaissance dashboard", "when": "" },
+    { "message": "built GhostManifest, a offensive Python tool for collecting, archiving and transferring files", "when": "" },
+    { "message": "built Java-Chat-Server, a multi-client chat application with AES-encrypted messaging", "when": "" },
+    { "message": "began pursuing offensive security and custom tooling in 2023", "when": "2023" }
   ],
   "currently": {
     "Currently Building": ["SpectralStrike", "Windows 11 exploit framework"],
