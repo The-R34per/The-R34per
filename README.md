@@ -11,7 +11,7 @@
 <p align="center">
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-    <img alt="About, as a git log: building a windows 11 exploit framework that goes undetected from windows defender; learning Swift and how to build iOS applications; started back doing all of this in 2023" src="profile/cards/about-light.svg" width="100%">
+    <img alt="About, as a git log: developing a Windows 11 exploit framework for offensive security research; learning Swift and iOS application development; researching Windows internals, endpoint security and application security; built SpectralStrike, a beginner-focused OSINT and reconnaissance dashboard; built GhostManifest, a offensive Python tool for collecting, archiving and transferring files; built Java-Chat-Server, a multi-client chat application with AES-encrypted messaging; began pursuing offensive security and custom tooling in 2023" src="profile/cards/about-light.svg" width="100%">
   </picture>
 </p>
 
