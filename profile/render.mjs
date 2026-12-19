@@ -271,7 +271,7 @@ function buildAbout(c, ctx) {
   const t = c.theme;
   const commits = ctx.cfg.about;
   const top = 110;
-  const gap = 72;
+  const gap = 44;
   c.raw(`<line x1="0" y1="44" x2="1280" y2="44" stroke="${t.border}" stroke-width="1"/>`);
   [26, 46, 66].forEach((x) => c.circle(x, 22, 5, { fill: t.levels[2] }));
   c.text(92, 27, 'git log --graph --oneline --decorate', { size: 14, fill: t.sub });
@@ -290,16 +290,22 @@ function buildAbout(c, ctx) {
     c.text(1220, y + 5, cm.when, { size: 14, fill: t.sub, anchor: 'end', cls: 'fade', delay: d });
   });
 
-  c.raw(`<line x1="24" y1="284" x2="1256" y2="284" stroke="${t.border}" stroke-width="1"/>`);
-  c.text(60, 316, 'CURRENTLY WORKING ON', { size: 13, weight: 700, fill: t.levels[4], cls: 'fade', delay: 1.6 });
+  const base = last + 30;
+  c.raw(`<line x1="24" y1="${base}" x2="1256" y2="${base}" stroke="${t.border}" stroke-width="1"/>`);
+  c.text(60, base + 32, 'CURRENTLY WORKING ON', { size: 13, weight: 700, fill: t.levels[4], cls: 'fade', delay: 1.6 });
   Object.entries(ctx.cfg.currently).forEach(([heading, items], i) => {
     const x = 60 + i * 300;
     const d = 1.8 + i * 0.15;
-    c.text(x, 350, heading, { size: 14, weight: 700, cls: 'fade', delay: d });
+    c.text(x, base + 66, heading, { size: 14, weight: 700, cls: 'fade', delay: d });
     items.forEach((item, j) => {
-      c.runs(x, 374 + j * 22, [{ t: '> ', fill: t.levels[4] }, { t: item, fill: t.text }], { size: 13, cls: 'fade', delay: d + 0.1 + j * 0.1 });
+      c.runs(x, base + 90 + j * 22, [{ t: '> ', fill: t.levels[4] }, { t: item, fill: t.text }], { size: 13, cls: 'fade', delay: d + 0.1 + j * 0.1 });
     });
   });
+}
+
+function aboutHeight(commitCount) {
+  const base = 110 + (commitCount - 1) * 44 + 30;
+  return base + 134 + 30;
 }
 
 function buildStack(c, ctx) {
@@ -481,7 +487,7 @@ export function makeSpecs(cfg) {
       alt: `${cfg.name}: a photo drawn as squares, a pixel-art name, ${cfg.role}, ${cfg.location}`
     },
     {
-      id: 'about', w: 1280, h: 440, build: buildAbout,
+      id: 'about', w: 1280, h: aboutHeight(cfg.about.length), build: buildAbout,
       alt: `About, as a git log: ${cfg.about.map((a) => a.message).join('; ')}`
     },
     {
